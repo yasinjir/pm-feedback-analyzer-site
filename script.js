@@ -5,30 +5,38 @@ const sampleFeedback = `- The app is useful but finding past sessions is confusi
 - I would love better filters for searching players.
 - Match reminders sometimes come too late.`;
 
-const feedbackInput = document.getElementById("feedbackInput");
-const feedbackCount = document.getElementById("feedbackCount");
-const analyzeMain = document.getElementById("analyzeMain");
-const analyzeHero = document.getElementById("analyzeHero");
-const useSample = document.getElementById("useSample");
+const feedbackInput = document.getElementById("feedback-input");
+const feedbackCount = document.getElementById("feedback-count");
+const analyzeBtn = document.getElementById("analyze-btn");
+const sampleBtn = document.getElementById("sample-btn");
+const outputPanel = document.getElementById("output-panel");
 
-function updateCount() {
+function updateFeedbackCount() {
   const count = feedbackInput.value
     .split("\n")
-    .map(line => line.trim())
+    .map((line) => line.trim())
     .filter(Boolean).length;
-  feedbackCount.textContent = count;
+
+  feedbackCount.textContent = `${count} raw feedback line${count === 1 ? "" : "s"} ready to analyze`;
 }
 
-feedbackInput.addEventListener("input", updateCount);
-analyzeMain.addEventListener("click", () => {
-  document.getElementById("example").scrollIntoView({ behavior: "smooth", block: "start" });
-});
-analyzeHero.addEventListener("click", () => {
-  document.getElementById("example").scrollIntoView({ behavior: "smooth", block: "start" });
-});
-useSample.addEventListener("click", () => {
+function flashOutput() {
+  outputPanel.classList.remove("output-flash");
+  void outputPanel.offsetWidth;
+  outputPanel.classList.add("output-flash");
+}
+
+feedbackInput.addEventListener("input", updateFeedbackCount);
+
+sampleBtn.addEventListener("click", () => {
   feedbackInput.value = sampleFeedback;
-  updateCount();
+  updateFeedbackCount();
 });
 
-updateCount();
+analyzeBtn.addEventListener("click", () => {
+  updateFeedbackCount();
+  flashOutput();
+  outputPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+updateFeedbackCount();

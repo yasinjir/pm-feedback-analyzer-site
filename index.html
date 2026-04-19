@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PM Feedback Analyzer</title>
+  <meta name="description" content="A polished product concept for turning raw user feedback into clear product decisions." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <div class="container">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">✦</div>
+          <div>
+            <p class="eyebrow">Product concept</p>
+            <h1 class="brand-title">PM Feedback Analyzer</h1>
+          </div>
+        </div>
+
+        <nav class="nav">
+          <a href="#features">Features</a>
+          <a href="#workflow">Workflow</a>
+          <a href="#example">Example</a>
+          <a class="nav-cta" href="#example">Try the concept</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="pill">Built for product managers</span>
+          <h2>Turn raw user feedback into clear product decisions</h2>
+          <p>
+            A polished PM workflow for organizing scattered feedback into themes,
+            pain points, feature requests, and priority signals.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-dark" id="analyzeHero">Analyze Feedback</button>
+            <a class="btn btn-light" href="#example">View Example Output</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="mini-card">
+              <span>Input</span>
+              <strong>Raw feedback</strong>
+            </div>
+            <div class="mini-card">
+              <span>Output</span>
+              <strong>Structured insight</strong>
+            </div>
+            <div class="mini-card">
+              <span>Outcome</span>
+              <strong>Faster prioritization</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="insight-board">
+          <div class="board-top">
+            <div>
+              <p>Insight board</p>
+              <h3>A cleaner view of user signals</h3>
+            </div>
+            <span class="board-badge">Live concept</span>
+          </div>
+
+          <div class="board-stats">
+            <div class="board-stat">
+              <span>Themes</span>
+              <strong>4</strong>
+            </div>
+            <div class="board-stat">
+              <span>Pain points</span>
+              <strong>3</strong>
+            </div>
+            <div class="board-stat">
+              <span>Priority cues</span>
+              <strong>4</strong>
+            </div>
+          </div>
+
+          <div class="board-box">
+            <p class="board-label">What this concept does well</p>
+            <div class="check-list">
+              <div class="check-row">Groups similar feedback into clear themes</div>
+              <div class="check-row">Separates pain points from requests</div>
+              <div class="check-row">Helps PMs move faster from input to action</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <main class="container main-content">
+    <section class="section" id="features">
+      <div class="section-heading">
+        <span class="pill">Core benefits</span>
+        <h3>Designed to feel like a real PM product</h3>
+        <p>
+          The page reads like a polished SaaS landing page while still demonstrating
+          the actual product workflow clearly.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="icon-box">◫</div>
+          <h4>Organized feedback</h4>
+          <p>Messy notes become clearer categories so product teams can scan, compare, and discuss them faster.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-box">!</div>
+          <h4>Actionable signals</h4>
+          <p>Pain points, requests, and recurring friction are separated into distinct outputs that are easier to use.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="icon-box">◎</div>
+          <h4>Practical prioritization</h4>
+          <p>The result is designed for planning and prioritization, not just summarization for its own sake.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="demo-grid section" id="example">
+      <article class="panel">
+        <div class="panel-head">
+          <div>
+            <h4>Raw feedback</h4>
+            <p><span id="feedbackCount">6</span> feedback lines ready to review</p>
+          </div>
+          <span class="panel-tag">Input</span>
+        </div>
+
+        <textarea id="feedbackInput">- The app is useful but finding past sessions is confusing.
+- I want an easier way to reschedule matches.
+- Notifications are helpful, but there are too many of them.
+- It takes too many steps to join a match.
+- I would love better filters for searching players.
+- Match reminders sometimes come too late.</textarea>
+
+        <div class="panel-actions">
+          <button class="btn btn-primary" id="analyzeMain">Analyze Feedback</button>
+          <button class="btn btn-light" id="useSample">Use Sample</button>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-head">
+          <div>
+            <h4>Structured insight</h4>
+            <p>Themes, pain points, requests, and suggested priorities</p>
+          </div>
+          <span class="panel-tag panel-tag-green">Output</span>
+        </div>
+
+        <div id="outputWrap">
+          <div class="output-grid">
+            <section class="output-card">
+              <h5>Themes</h5>
+              <ul>
+                <li>Navigation and discoverability</li>
+                <li>Scheduling and match management</li>
+                <li>Notifications</li>
+                <li>Search and filtering</li>
+              </ul>
+            </section>
+
+            <section class="output-card">
+              <h5>Pain points</h5>
+              <ul>
+                <li>Users struggle to find past sessions</li>
+                <li>Joining a match feels too complex</li>
+                <li>Notifications feel noisy or late</li>
+              </ul>
+            </section>
+          </div>
+
+          <section class="output-card">
+            <h5>Feature requests</h5>
+            <ul>
+              <li>Easier rescheduling</li>
+              <li>Better player filters</li>
+              <li>Improved reminder timing</li>
+            </ul>
+          </section>
+
+          <section class="priority-card">
+            <div class="priority-head">
+              <span class="priority-icon">◎</span>
+              <h5>Suggested priorities</h5>
+            </div>
+
+            <div class="priority-list">
+              <div class="priority-row">
+                <span class="priority-badge high">High</span>
+                <p>Simplify the match join flow</p>
+              </div>
+              <div class="priority-row">
+                <span class="priority-badge high">High</span>
+                <p>Improve reminders and timing</p>
+              </div>
+              <div class="priority-row">
+                <span class="priority-badge medium">Medium</span>
+                <p>Improve search filters</p>
+              </div>
+              <div class="priority-row">
+                <span class="priority-badge medium">Medium</span>
+                <p>Improve session discoverability</p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="workflow">
+      <div class="section-heading">
+        <span class="pill">Simple workflow</span>
+        <h3>A product flow PMs instantly understand</h3>
+        <p>
+          Paste feedback, analyze it, review structured output, and use it for
+          prioritization.
+        </p>
+      </div>
+
+      <div class="workflow-grid">
+        <article class="step-card">
+          <span>01</span>
+          <h4>Paste raw feedback</h4>
+          <p>Collect notes from surveys, interviews, tickets, or reviews.</p>
+        </article>
+        <article class="step-card">
+          <span>02</span>
+          <h4>Analyze the input</h4>
+          <p>Turn scattered comments into a more readable structure.</p>
+        </article>
+        <article class="step-card">
+          <span>03</span>
+          <h4>Review the output</h4>
+          <p>See themes, pain points, requests, and simple priority signals.</p>
+        </article>
+        <article class="step-card">
+          <span>04</span>
+          <h4>Use it in planning</h4>
+          <p>Bring the output into roadmap, PRD, or backlog decisions.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-card">
+      <div>
+        <p class="cta-eyebrow">Next step</p>
+        <h3>A polished landing page, not just a prototype</h3>
+        <p class="cta-copy">
+          This version is presentation-ready and can be used as the public face
+          of your product idea before moving into a real build.
+        </p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-light-solid" href="#top">Share the concept</a>
+        <a class="btn btn-outline-on-color" href="#example">Build next version</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-brand">PM Feedback Analyzer</div>
+      <p>Concept page for a practical product management workflow.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

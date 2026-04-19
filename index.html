@@ -1,282 +1,396 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PM Feedback Analyzer</title>
-  <meta name="description" content="A polished product concept for turning raw user feedback into clear product decisions." />
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <div class="page-shell">
-    <div class="bg-orb orb-1"></div>
-    <div class="bg-orb orb-2"></div>
-    <div class="bg-orb orb-3"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignalForge — From feedback to PRD to execution</title>
+    <meta
+      name="description"
+      content="SignalForge helps product teams collect feedback, generate insights, create standardized PRDs, and prepare execution-ready tasks in one workflow."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="bg-orb orb-1"></div>
+      <div class="bg-orb orb-2"></div>
+      <div class="bg-orb orb-3"></div>
 
-    <div class="container">
-      <header class="topbar">
+      <header class="topbar container">
         <div class="brand">
-          <div class="brand-mark">✦</div>
-          <div>
-            <p class="eyebrow">Product concept</p>
-            <h1 class="brand-title">PM Feedback Analyzer</h1>
+          <div class="brand-mark">S</div>
+          <div class="brand-copy">
+            <div class="brand-kicker">Product operations platform</div>
+            <div class="brand-name">SignalForge</div>
           </div>
         </div>
 
         <nav class="nav">
-          <a href="#features">Features</a>
+          <a href="#modules">Modules</a>
+          <a href="#insights">Insights</a>
           <a href="#workflow">Workflow</a>
-          <a href="#example">Example</a>
-          <a class="nav-cta" href="#example">Try the concept</a>
+          <a href="#cta">Next step</a>
         </nav>
+
+        <a class="btn btn-dark btn-nav" href="#insights">View concept</a>
       </header>
 
-      <section class="hero">
-        <div class="hero-copy">
-          <span class="pill">Built for product managers</span>
-          <h2>Turn raw user feedback into clear product decisions</h2>
-          <p>
-            A polished PM workflow for organizing scattered feedback into themes,
-            pain points, feature requests, and priority signals.
-          </p>
+      <main>
+        <section class="hero container">
+          <div class="hero-copy">
+            <div class="eyebrow">Product operations platform</div>
+            <h1>From feedback collection to PRDs and execution-ready tasks</h1>
+            <p class="hero-subtitle">
+              SignalForge gives product teams one structured system to collect
+              product signals, generate insight, standardize requirements, and
+              prepare work for delivery.
+            </p>
 
-          <div class="hero-actions">
-            <button class="btn btn-dark" id="analyzeHero">Analyze Feedback</button>
-            <a class="btn btn-light" href="#example">View Example Output</a>
-          </div>
+            <div class="hero-actions">
+              <a class="btn btn-dark" href="#modules">Explore SignalForge</a>
+              <a class="btn btn-light" href="#insights">Review current module</a>
+            </div>
 
-          <div class="hero-stats">
-            <div class="mini-card">
-              <span>Input</span>
-              <strong>Raw feedback</strong>
-            </div>
-            <div class="mini-card">
-              <span>Output</span>
-              <strong>Structured insight</strong>
-            </div>
-            <div class="mini-card">
-              <span>Outcome</span>
-              <strong>Faster prioritization</strong>
-            </div>
-          </div>
-        </div>
-
-        <div class="insight-board">
-          <div class="board-top">
-            <div>
-              <p>Insight board</p>
-              <h3>A cleaner view of user signals</h3>
-            </div>
-            <span class="board-badge">Live concept</span>
-          </div>
-
-          <div class="board-stats">
-            <div class="board-stat">
-              <span>Themes</span>
-              <strong>4</strong>
-            </div>
-            <div class="board-stat">
-              <span>Pain points</span>
-              <strong>3</strong>
-            </div>
-            <div class="board-stat">
-              <span>Priority cues</span>
-              <strong>4</strong>
+            <div class="hero-highlights">
+              <article class="mini-card">
+                <span class="mini-label">Collection</span>
+                <strong>Forms, surveys, imports</strong>
+              </article>
+              <article class="mini-card">
+                <span class="mini-label">Standardization</span>
+                <strong>Insights and PRDs</strong>
+              </article>
+              <article class="mini-card">
+                <span class="mini-label">Execution</span>
+                <strong>Tasks for delivery</strong>
+              </article>
             </div>
           </div>
 
-          <div class="board-box">
-            <p class="board-label">What this concept does well</p>
-            <div class="check-list">
-              <div class="check-row">Groups similar feedback into clear themes</div>
-              <div class="check-row">Separates pain points from requests</div>
-              <div class="check-row">Helps PMs move faster from input to action</div>
+          <aside class="hero-panel">
+            <div class="panel-head">
+              <div>
+                <div class="panel-kicker">Current release focus</div>
+                <h2>SignalForge Insights</h2>
+                <p>
+                  The first public module demonstrates how raw feedback becomes
+                  structured insight that teams can carry into documentation and
+                  delivery.
+                </p>
+              </div>
+              <span class="tag tag-indigo">Module 01</span>
             </div>
+
+            <div class="stats-grid">
+              <div class="stat-card">
+                <span>Themes</span>
+                <strong>4</strong>
+              </div>
+              <div class="stat-card">
+                <span>Pain points</span>
+                <strong>3</strong>
+              </div>
+              <div class="stat-card">
+                <span>Priority cues</span>
+                <strong>4</strong>
+              </div>
+            </div>
+
+            <div class="proof-card">
+              <div class="proof-title">What the current module proves</div>
+
+              <div class="proof-item">
+                <span class="proof-icon">✓</span>
+                <span>Cluster scattered feedback into readable themes</span>
+              </div>
+
+              <div class="proof-item">
+                <span class="proof-icon">✓</span>
+                <span>Separate pain points from requests and signals</span>
+              </div>
+
+              <div class="proof-item">
+                <span class="proof-icon">✓</span>
+                <span>Create a reliable starting point for PRDs and tasks</span>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <section id="modules" class="section container">
+          <div class="section-header">
+            <div class="section-eyebrow">Platform architecture</div>
+            <h2>One product, four connected modules</h2>
+            <p>
+              SignalForge is designed as a full workflow. The current live
+              concept focuses on Insights, but the product vision spans
+              collection, synthesis, standardization, and execution.
+            </p>
           </div>
-        </div>
-      </section>
-    </div>
-  </div>
 
-  <main class="container main-content">
-    <section class="section" id="features">
-      <div class="section-heading">
-        <span class="pill">Core benefits</span>
-        <h3>Designed to feel like a real PM product</h3>
-        <p>
-          The page reads like a polished SaaS landing page while still demonstrating
-          the actual product workflow clearly.
-        </p>
-      </div>
+          <div class="modules-grid">
+            <article class="module-card">
+              <div class="module-icon">C</div>
+              <h3>SignalForge Collect</h3>
+              <p>
+                Capture feedback through forms, surveys, links, imports, and
+                structured inputs.
+              </p>
+            </article>
 
-      <div class="features-grid">
-        <article class="feature-card">
-          <div class="icon-box">◫</div>
-          <h4>Organized feedback</h4>
-          <p>Messy notes become clearer categories so product teams can scan, compare, and discuss them faster.</p>
-        </article>
+            <article class="module-card module-card-current">
+              <div class="module-topline">
+                <div class="module-icon module-icon-indigo">I</div>
+                <span class="tag tag-white">Current focus</span>
+              </div>
+              <h3>SignalForge Insights</h3>
+              <p>
+                Turn scattered feedback into themes, pain points, feature
+                requests, and reports.
+              </p>
+            </article>
 
-        <article class="feature-card">
-          <div class="icon-box">!</div>
-          <h4>Actionable signals</h4>
-          <p>Pain points, requests, and recurring friction are separated into distinct outputs that are easier to use.</p>
-        </article>
+            <article class="module-card">
+              <div class="module-icon">P</div>
+              <h3>SignalForge PRD Studio</h3>
+              <p>
+                Transform validated insight into a standardized product
+                requirements document.
+              </p>
+            </article>
 
-        <article class="feature-card">
-          <div class="icon-box">◎</div>
-          <h4>Practical prioritization</h4>
-          <p>The result is designed for planning and prioritization, not just summarization for its own sake.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="demo-grid section" id="example">
-      <article class="panel">
-        <div class="panel-head">
-          <div>
-            <h4>Raw feedback</h4>
-            <p><span id="feedbackCount">6</span> feedback lines ready to review</p>
+            <article class="module-card">
+              <div class="module-icon">T</div>
+              <h3>SignalForge Tasks</h3>
+              <p>
+                Break PRDs into execution-ready stories, tasks, and delivery
+                inputs.
+              </p>
+            </article>
           </div>
-          <span class="panel-tag">Input</span>
-        </div>
+        </section>
 
-        <textarea id="feedbackInput">- The app is useful but finding past sessions is confusing.
+        <section id="insights" class="section section-demo container">
+          <div class="demo-column input-panel">
+            <div class="panel-top">
+              <div>
+                <h3>SignalForge Insights</h3>
+                <p id="feedback-count">6 raw feedback lines ready to analyze</p>
+              </div>
+              <span class="tag tag-indigo-soft">Current module</span>
+            </div>
+
+            <textarea id="feedback-input" aria-label="Feedback input">
+- The app is useful but finding past sessions is confusing.
 - I want an easier way to reschedule matches.
 - Notifications are helpful, but there are too many of them.
 - It takes too many steps to join a match.
 - I would love better filters for searching players.
 - Match reminders sometimes come too late.</textarea>
 
-        <div class="panel-actions">
-          <button class="btn btn-primary" id="analyzeMain">Analyze Feedback</button>
-          <button class="btn btn-light" id="useSample">Use Sample</button>
-        </div>
-      </article>
-
-      <article class="panel">
-        <div class="panel-head">
-          <div>
-            <h4>Structured insight</h4>
-            <p>Themes, pain points, requests, and suggested priorities</p>
-          </div>
-          <span class="panel-tag panel-tag-green">Output</span>
-        </div>
-
-        <div id="outputWrap">
-          <div class="output-grid">
-            <section class="output-card">
-              <h5>Themes</h5>
-              <ul>
-                <li>Navigation and discoverability</li>
-                <li>Scheduling and match management</li>
-                <li>Notifications</li>
-                <li>Search and filtering</li>
-              </ul>
-            </section>
-
-            <section class="output-card">
-              <h5>Pain points</h5>
-              <ul>
-                <li>Users struggle to find past sessions</li>
-                <li>Joining a match feels too complex</li>
-                <li>Notifications feel noisy or late</li>
-              </ul>
-            </section>
+            <div class="demo-actions">
+              <button id="analyze-btn" class="btn btn-indigo" type="button">
+                Analyze feedback
+              </button>
+              <button id="sample-btn" class="btn btn-light" type="button">
+                Use sample
+              </button>
+            </div>
           </div>
 
-          <section class="output-card">
-            <h5>Feature requests</h5>
-            <ul>
-              <li>Easier rescheduling</li>
-              <li>Better player filters</li>
-              <li>Improved reminder timing</li>
-            </ul>
-          </section>
-
-          <section class="priority-card">
-            <div class="priority-head">
-              <span class="priority-icon">◎</span>
-              <h5>Suggested priorities</h5>
+          <div class="demo-column output-panel" id="output-panel">
+            <div class="panel-top">
+              <div>
+                <h3>Structured insight output</h3>
+                <p>
+                  Themes, pain points, requests, and signals for prioritization
+                </p>
+              </div>
+              <span class="tag tag-green">Output</span>
             </div>
 
-            <div class="priority-list">
-              <div class="priority-row">
-                <span class="priority-badge high">High</span>
-                <p>Simplify the match join flow</p>
+            <div class="output-grid two-col">
+              <div class="output-block">
+                <h4>Themes</h4>
+                <ul>
+                  <li>Navigation and discoverability</li>
+                  <li>Scheduling and match management</li>
+                  <li>Notifications</li>
+                  <li>Search and filtering</li>
+                </ul>
               </div>
-              <div class="priority-row">
-                <span class="priority-badge high">High</span>
-                <p>Improve reminders and timing</p>
-              </div>
-              <div class="priority-row">
-                <span class="priority-badge medium">Medium</span>
-                <p>Improve search filters</p>
-              </div>
-              <div class="priority-row">
-                <span class="priority-badge medium">Medium</span>
-                <p>Improve session discoverability</p>
+
+              <div class="output-block">
+                <h4>Pain points</h4>
+                <ul>
+                  <li>Users struggle to find past sessions</li>
+                  <li>Joining a match feels too complex</li>
+                  <li>Notifications feel noisy or late</li>
+                </ul>
               </div>
             </div>
-          </section>
+
+            <div class="output-block">
+              <h4>Feature requests</h4>
+              <ul>
+                <li>Easier rescheduling</li>
+                <li>Better player filters</li>
+                <li>Improved reminder timing</li>
+              </ul>
+            </div>
+
+            <div class="priorities-block">
+              <div class="priorities-title">Suggested priorities</div>
+
+              <div class="priority-item">
+                <span class="pill pill-red">High</span>
+                <span>Simplify the match join flow</span>
+              </div>
+
+              <div class="priority-item">
+                <span class="pill pill-red">High</span>
+                <span>Improve reminders and timing</span>
+              </div>
+
+              <div class="priority-item">
+                <span class="pill pill-amber">Medium</span>
+                <span>Improve search filters</span>
+              </div>
+
+              <div class="priority-item">
+                <span class="pill pill-amber">Medium</span>
+                <span>Improve session discoverability</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section container">
+          <div class="section-header">
+            <div class="section-eyebrow">Strategic value</div>
+            <h2>Why SignalForge is more than a survey tool</h2>
+            <p>
+              The product is designed to connect collection, understanding,
+              documentation, and delivery in one product narrative.
+            </p>
+          </div>
+
+          <div class="value-grid">
+            <article class="value-card">
+              <div class="value-icon">01</div>
+              <h3>Collect signals</h3>
+              <p>
+                Start with forms, surveys, imports, and research inputs instead
+                of relying on scattered tools and manual collection.
+              </p>
+            </article>
+
+            <article class="value-card">
+              <div class="value-icon">02</div>
+              <h3>Forge clarity</h3>
+              <p>
+                Structure feedback into repeatable insight that product teams can
+                actually use for decisions, reports, and prioritization.
+              </p>
+            </article>
+
+            <article class="value-card">
+              <div class="value-icon">03</div>
+              <h3>Move to execution</h3>
+              <p>
+                Use insight as the starting point for standardized PRDs and task
+                outputs instead of stopping at summarization.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="workflow" class="section container">
+          <div class="section-header">
+            <div class="section-eyebrow">Workflow</div>
+            <h2>A product flow that stays coherent end to end</h2>
+            <p>
+              The current concept begins with Insights, but the full SignalForge
+              workflow is intentionally designed as one chain from feedback to
+              delivery.
+            </p>
+          </div>
+
+          <div class="workflow-grid">
+            <article class="workflow-card">
+              <span class="workflow-step">01</span>
+              <h3>Collect</h3>
+              <p>
+                Capture data from surveys, forms, links, manual input, or
+                imported files.
+              </p>
+            </article>
+
+            <article class="workflow-card">
+              <span class="workflow-step">02</span>
+              <h3>Insights</h3>
+              <p>
+                Organize raw feedback into themes, pain points, requests, and
+                reports.
+              </p>
+            </article>
+
+            <article class="workflow-card">
+              <span class="workflow-step">03</span>
+              <h3>PRD Studio</h3>
+              <p>
+                Convert validated insight into standardized product
+                requirements.
+              </p>
+            </article>
+
+            <article class="workflow-card">
+              <span class="workflow-step">04</span>
+              <h3>Tasks</h3>
+              <p>
+                Generate delivery-ready stories, tasks, and execution
+                structure.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="cta" class="section container">
+          <div class="cta-card">
+            <div class="cta-copy">
+              <div class="cta-eyebrow">Current direction</div>
+              <h2>SignalForge Insights is the first public step</h2>
+              <p>
+                The landing page now presents a real product vision: a platform
+                that starts with feedback and extends through PRDs and
+                execution-ready tasks.
+              </p>
+            </div>
+
+            <div class="cta-actions">
+              <a class="btn btn-white" href="#modules">Share SignalForge</a>
+              <a class="btn btn-outline-white" href="#workflow"
+                >Define MVP next</a
+              >
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer container">
+        <div class="footer-brand">SignalForge</div>
+        <div class="footer-copy">
+          Product operations platform — from feedback to PRD to execution.
         </div>
-      </article>
-    </section>
+      </footer>
+    </div>
 
-    <section class="section" id="workflow">
-      <div class="section-heading">
-        <span class="pill">Simple workflow</span>
-        <h3>A product flow PMs instantly understand</h3>
-        <p>
-          Paste feedback, analyze it, review structured output, and use it for
-          prioritization.
-        </p>
-      </div>
-
-      <div class="workflow-grid">
-        <article class="step-card">
-          <span>01</span>
-          <h4>Paste raw feedback</h4>
-          <p>Collect notes from surveys, interviews, tickets, or reviews.</p>
-        </article>
-        <article class="step-card">
-          <span>02</span>
-          <h4>Analyze the input</h4>
-          <p>Turn scattered comments into a more readable structure.</p>
-        </article>
-        <article class="step-card">
-          <span>03</span>
-          <h4>Review the output</h4>
-          <p>See themes, pain points, requests, and simple priority signals.</p>
-        </article>
-        <article class="step-card">
-          <span>04</span>
-          <h4>Use it in planning</h4>
-          <p>Bring the output into roadmap, PRD, or backlog decisions.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="cta-card">
-      <div>
-        <p class="cta-eyebrow">Next step</p>
-        <h3>A polished landing page, not just a prototype</h3>
-        <p class="cta-copy">
-          This version is presentation-ready and can be used as the public face
-          of your product idea before moving into a real build.
-        </p>
-      </div>
-      <div class="cta-actions">
-        <a class="btn btn-light-solid" href="#top">Share the concept</a>
-        <a class="btn btn-outline-on-color" href="#example">Build next version</a>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <div class="footer-brand">PM Feedback Analyzer</div>
-      <p>Concept page for a practical product management workflow.</p>
-    </footer>
-  </main>
-
-  <script src="script.js"></script>
-</body>
+    <script src="./script.js"></script>
+  </body>
 </html>
